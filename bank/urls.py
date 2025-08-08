@@ -21,5 +21,7 @@ from config import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('client/',views.client_list ),
-     path('client/<int:pk>/',views.client_list_pk ),
+    path('client/<int:pk>/',views.client_list_pk ),
+    path('transaction/',views.Transaction_list ),
+    path('transaction/<int:pk>/',views.Transaction_list_pk ),
 ]
